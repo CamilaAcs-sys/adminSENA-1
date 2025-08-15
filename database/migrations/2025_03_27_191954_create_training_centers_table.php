@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('training_centers', function (Blueprint $table) {
             $table->id();
-            $table->string('names');
+            $table->string('namesss');
             $table->string('location');
             $table->timestamps();
         });
